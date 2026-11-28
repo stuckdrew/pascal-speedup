@@ -1,0 +1,4 @@
+# Neutral 3-prompt video set for Wan 2.2 TI2V 5B A/B runs (one per line; fixed seed via --seed)
+Ocean waves rolling onto a sandy beach at sunset, white foam spreading over wet sand, slow camera pan along the shoreline.
+A ginger cat walking slowly across a sunlit living room floor, past a sofa and a potted plant, camera following at floor level.
+City traffic at dusk on a wide avenue, car headlights and tail lights streaming past, tall buildings with lit windows, static camera.

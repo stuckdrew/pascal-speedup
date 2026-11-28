@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a1b1e"/><stop offset="1" stop-color="#141517"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" x2="1">
+      <stop offset="0" stop-color="#1971c2"/><stop offset="1" stop-color="#4dabf7"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="22" fill="url(#bg)"/>
+  <text x="56" y="128" font-size="72" font-weight="800" fill="#ffffff">gpu-unlock-max</text>
+  <text x="58" y="172" font-size="24" fill="#d0dbe6">Full-speed image AI for GeForce GTX 10xx</text>
+  <text x="58" y="204" font-size="17" fill="#8a9bb0">Powered by Pascal's Layer · int8 DP4A · stock NVIDIA driver</text>
+  <g font-size="15" fill="#4dabf7">
+    <rect x="58" y="230" width="104" height="34" rx="17" fill="none" stroke="#1971c2"/><text x="110" y="252" text-anchor="middle">GTX 10</text>
+    <rect x="174" y="230" width="104" height="34" rx="17" fill="none" stroke="#1971c2"/><text x="226" y="252" text-anchor="middle">P102</text>
+    <rect x="290" y="230" width="104" height="34" rx="17" fill="none" stroke="#1971c2"/><text x="342" y="252" text-anchor="middle">P40</text>
+  </g>
+  <text x="770" y="56" font-size="14" letter-spacing="1.5" fill="#8a9bb0">SDXL 1024 · SECONDS PER IMAGE · GTX 1050 Ti</text>
+  <text x="770" y="96" font-size="17" font-weight="700" fill="#ffffff">DMD2 4-step</text>
+  <rect x="770" y="108" width="300" height="12" rx="6" fill="#2c3440"/><text x="1078" y="119" font-size="13" fill="#8a9bb0">22.2 stock</text>
+  <rect x="770" y="128" width="99" height="14" rx="7" fill="url(#bar)"/><text x="877" y="140" font-size="14" font-weight="700" fill="#4dabf7">7.3</text>
+  <text x="770" y="190" font-size="17" font-weight="700" fill="#ffffff">20-step, cfg 5</text>
+  <rect x="770" y="202" width="300" height="12" rx="6" fill="#2c3440"/><text x="1078" y="213" font-size="13" fill="#8a9bb0">204 stock</text>
+  <rect x="770" y="222" width="98" height="14" rx="7" fill="url(#bar)"/><text x="876" y="234" font-size="14" font-weight="700" fill="#4dabf7">66.7</text>
+</svg>

@@ -1,0 +1,11 @@
+Pascal's Layer
+Copyright 2026 the Pascal's Layer authors
+
+The core package (pascals_layer/, adapters/diffusers/, tests/) is licensed under the Apache License 2.0 (LICENSE).
+The ComfyUI node pack (adapters/comfyui/ and the root __init__.py) imports ComfyUI and is licensed under GPL-3.0
+(adapters/comfyui/LICENSE).
+
+Credits: the attention design follows SageAttention's ideas (K smoothing, int8 QK, low-bit PV).
+adapters/diffusers/taehv.py is vendored from madebyollin/taehv (MIT, license header kept in the file).
+TAESDXL weights (madebyollin/taesdxl, MIT) are downloaded at runtime and not bundled.
+The GEMM was benchmarked against zxcchel's MIT dp4a kernel (forge-pascal-int8-speedup); none of that code is included.

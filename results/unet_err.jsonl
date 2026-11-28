@@ -1,0 +1,10 @@
+{"mode": "eng", "s11_steps1_relerr": 0.1554, "s11_steps2_relerr": 0.314, "s22_steps1_relerr": 0.2287, "s22_steps2_relerr": 0.3938}
+{"mode": "eng:int8_convs=1", "s11_steps1_relerr": 0.2375, "s11_steps2_relerr": 0.3855, "s22_steps1_relerr": 0.2712, "s22_steps2_relerr": 0.442}
+{"mode": "eng:int8_attention=0", "s11_steps1_relerr": 0.1274, "s11_steps2_relerr": 0.2691, "s22_steps1_relerr": 0.235, "s22_steps2_relerr": 0.3986}
+{"mode": "stock", "s11_steps1_vs_ref16": 0.3542, "s11_steps2_vs_ref16": 0.4428, "s22_steps1_vs_ref16": 0.3718, "s22_steps2_vs_ref16": 0.5171}
+{"mode": "eng", "s11_steps1_relerr": 0.1554, "s11_steps1_vs_ref16": 0.3697, "s11_steps2_relerr": 0.314, "s11_steps2_vs_ref16": 0.4456, "s22_steps1_relerr": 0.2287, "s22_steps1_vs_ref16": 0.4128, "s22_steps2_relerr": 0.3938, "s22_steps2_vs_ref16": 0.5562}
+{"mode": "eng:int8_convs=1", "s11_steps1_relerr": 0.2375, "s11_steps1_vs_ref16": 0.3932, "s11_steps2_relerr": 0.3855, "s11_steps2_vs_ref16": 0.4834, "s22_steps1_relerr": 0.2712, "s22_steps1_vs_ref16": 0.4276, "s22_steps2_relerr": 0.442, "s22_steps2_vs_ref16": 0.568}
+{"mode": "eng:int8_attention=0", "s11_steps1_relerr": 0.1274, "s11_steps1_vs_ref16": 0.3656, "s11_steps2_relerr": 0.2691, "s11_steps2_vs_ref16": 0.4466, "s22_steps1_relerr": 0.235, "s22_steps1_vs_ref16": 0.4165, "s22_steps2_relerr": 0.3986, "s22_steps2_vs_ref16": 0.5565}
+{"mode": "stock", "s11_steps1_vs_ref16": 0.3542, "s11_steps2_vs_ref16": 0.4428, "s22_steps1_vs_ref16": 0.3718, "s22_steps2_vs_ref16": 0.5171}
+{"mode": "eng", "s11_steps1_relerr": 0.2117, "s11_steps1_vs_ref16": 0.3505, "s11_steps2_relerr": 0.3409, "s11_steps2_vs_ref16": 0.448, "s22_steps1_relerr": 0.261, "s22_steps1_vs_ref16": 0.4062, "s22_steps2_relerr": 0.4486, "s22_steps2_vs_ref16": 0.5649}
+{"mode": "eng:weight_source=loaded", "s11_steps1_relerr": 0.1554, "s11_steps1_vs_ref16": 0.3697, "s11_steps2_relerr": 0.314, "s11_steps2_vs_ref16": 0.4456, "s22_steps1_relerr": 0.2287, "s22_steps1_vs_ref16": 0.4128, "s22_steps2_relerr": 0.3938, "s22_steps2_vs_ref16": 0.5562}

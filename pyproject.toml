@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pascals-layer"
+version = "0.1.0"
+description = "int8 DP4A inference for diffusion UNets on Pascal (sm_61) and Volta (sm_70) NVIDIA GPUs"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "Apache-2.0"}
+# The core is Apache-2.0. adapters/comfyui imports ComfyUI (GPL-3.0), carries its own LICENSE and is NOT packaged.
+dependencies = [
+    "torch>=2.1,<2.15",   # PyTorch 2.15 drops Pascal
+    "safetensors",
+    "ninja",              # torch JIT build of the CUDA kernels on first use (nvcc must be installed too)
+]
+
+[project.optional-dependencies]
+diffusers = ["diffusers>=0.27", "transformers", "accelerate"]
+test = ["pytest"]
+
+[tool.setuptools]
+packages = ["pascals_layer"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
