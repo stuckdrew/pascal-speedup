@@ -43,7 +43,7 @@ wheel). It imports the core with `import pascals_layer`; from a source checkout 
 
 ```
 cd <ComfyUI>/custom_nodes
-git clone <repo-url> pascals-layer
+git clone https://github.com/stuckdrew/ComfyUI-PascalSpeedup pascals-layer
 ```
 
 The repo root has a small `__init__.py` that loads this folder, so a plain clone (or ComfyUI-Manager's "install via git URL")
