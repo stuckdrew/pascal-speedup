@@ -69,7 +69,7 @@ Needs Linux, an sm_61 card (GTX 10xx / P102 / P40), PyTorch 2.1-2.14 with CUDA (
 
 ```
 cd ComfyUI/custom_nodes
-git clone https://github.com/stuckdrew/ComfyUI-PascalSpeedup pascals-layer
+git clone https://github.com/stuckdrew/pascal-speedup pascals-layer
 ```
 
 Workflow: Checkpoint -> (LoRAs) -> **Pascal's Layer** -> KSampler -> **Fast Decode** (TAESDXL), or the normal VAE Decode
