@@ -1,6 +1,6 @@
-<p align="center"><img src="docs/banner.svg" alt="gpu-unlock-max: SDXL 1024 on a GTX 1050 Ti, 22.2 s to 7.3 s per image" width="100%"></p>
+<p align="center"><img src="docs/banner.svg" alt="Pascal Speedup: SDXL 1024 on a GTX 1050 Ti, 22.2 s to 7.3 s per image" width="100%"></p>
 
-# gpu-unlock-max
+# Pascal Speedup
 
 *Powered by **Pascal's Layer**, our int8 DP4A engine for Pascal GPUs.*
 
@@ -19,7 +19,7 @@ no tensor cores. That limit is in the silicon, so no driver, patch or kernel mod
 software still runs Pascal through FP16/FP32 paths built for newer cards, which is the slow lane.
 
 Pascal does have one full-speed AI instruction: **`dp4a`**, a 4-way int8 dot product NVIDIA added for inference in
-2016. gpu-unlock-max uses Pascal's Layer to swap the UNet's Linear layers and attention for hand-written DP4A kernels, keep an int8 copy of the
+2016. Pascal Speedup uses Pascal's Layer to swap the UNet's Linear layers and attention for hand-written DP4A kernels, keep an int8 copy of the
 weights in pinned host RAM, and stream it to the card on a side stream. You don't need a patched driver, a VBIOS flash
 or a retrained model.
 
@@ -37,7 +37,7 @@ or a retrained model.
 All numbers are **measured** on a GTX 1050 Ti 4 GB laptop running SDXL 1024x1024 with about 2.1 GB of VRAM free. Stock is ComfyUI with fp8
 weights and fp32 compute. Wall time runs from sampler start to decoded image. Full method: [RESULTS.md](RESULTS.md).
 
-| lane | decode | stock (s) | gpu-unlock-max (s) | speedup |
+| lane | decode | stock (s) | Pascal Speedup (s) | speedup |
 |---|---|---|---|---|
 | DMD2 4-step | TAESD | 22.17 | **7.33** | 3.0x |
 | DMD2 4-step + `int8_convs` | TAESD | 22.17 | **6.54** | 3.4x |

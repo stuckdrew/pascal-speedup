@@ -8,7 +8,7 @@
     </linearGradient>
   </defs>
   <rect width="1200" height="300" rx="22" fill="url(#bg)"/>
-  <text x="56" y="128" font-size="72" font-weight="800" fill="#ffffff">gpu-unlock-max</text>
+  <text x="56" y="128" font-size="72" font-weight="800" fill="#ffffff">Pascal Speedup</text>
   <text x="58" y="172" font-size="24" fill="#d0dbe6">Full-speed image AI for GeForce GTX 10xx</text>
   <text x="58" y="204" font-size="17" fill="#8a9bb0">Powered by Pascal's Layer · int8 DP4A · stock NVIDIA driver</text>
   <g font-size="15" fill="#4dabf7">
